@@ -1,0 +1,63 @@
+# macOS / system
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs / reports
+*.log
+coverage/
+playwright-report/
+
+# Node / Vite / TypeScript
+node_modules/
+BTM_3D_Browser/node_modules/
+dist/
+BTM_3D_Browser/dist/
+.vite/
+BTM_3D_Browser/.vite/
+*.tsbuildinfo
+
+# Python / legacy prototype
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Browser game local artifacts
+BTM_3D_Browser/.vercel/
+BTM_3D_Browser/.netlify/
+
+# Unity and archived prototype caches
+_original_design/**/Library/
+_original_design/**/Temp/
+_original_design/**/Logs/
+_original_design/**/obj/
+_original_design/**/Build/
+_original_design/**/Builds/
+_original_design/**/MemoryCaptures/
+_original_design/**/UserSettings/
+_original_design/**/DerivedDataCache/
+
+# Generated screenshots / captures
+screenshots/
+captures/
+
+# Misc archive noise
+*.bak
+*.orig

@@ -1,0 +1,59 @@
+{
+  "name": "lab",
+  "biome": "lab",
+  "period_display": "Dr. Chronos' Laboratory - Present Day",
+  "bg_color": [40, 35, 45],
+  "player_spawn": [3, 10],
+  "lava_speed": 0,
+  "timer": 0,
+  "creature_target": 0,
+  "rift_targets": {
+    "28,10": "cambrian",
+    "default": "cambrian"
+  },
+  "creatures": [],
+  "npcs": [
+    {
+      "x": 10, "y": 9,
+      "name": "Dr. Chronos",
+      "color": [200, 180, 140],
+      "interact_radius": 90,
+      "action": null,
+      "dialogue": [
+        "You're awake! Thank goodness! The time machine... it exploded!",
+        "Creatures from across time have been scattered through rifts. We need to collect specimens to determine which periods have been affected.",
+        "I've modified this Bubble Gun to capture creatures. Point and click to shoot - the bubble will trap small creatures.",
+        "But be careful! If a creature is too large for your bubble strength, it will pop and the creature will chase you!",
+        "Upgrade your equipment at the Upgrade Station to capture larger creatures. Bring back specimens and I'll analyze them.",
+        "There's a rift open to the Cambrian period on the right. Head through when you're ready!"
+      ]
+    },
+    {
+      "x": 20, "y": 9,
+      "name": "Upgrade Station",
+      "color": [160, 140, 100],
+      "interact_radius": 70,
+      "action": "skill_tree",
+      "dialogue": [
+        "Access the Upgrade Station to improve your Weapon, Movement, and Survival capabilities.",
+        "Earn Research Points by capturing creatures and returning them to the lab."
+      ]
+    }
+  ],
+  "pickups": [],
+  "grid": [
+    [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+    [1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1],
+    [1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1],
+    [1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1],
+    [1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1],
+    [1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1],
+    [1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1],
+    [1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1],
+    [1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1],
+    [1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1],
+    [1,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,1],
+    [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+    [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]
+  ]
+}
