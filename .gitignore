@@ -61,3 +61,5 @@ captures/
 # Misc archive noise
 *.bak
 *.orig
+
+.vs/
